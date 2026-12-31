@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: RK-ORBIT Dashboards
+    orgId: 1
+    folder: RK-ORBIT
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards

@@ -1,0 +1,8 @@
+aws_region        = "us-east-1"
+environment        = "staging"
+vpc_cidr           = "10.42.0.0/16"
+db_instance_class  = "db.t4g.micro"
+db_name            = "rk_orbit_dev"
+db_username        = "rk_orbit_app"
+# Pass db_password via environment variable: TF_VAR_db_password
+log_retention_days = 30
